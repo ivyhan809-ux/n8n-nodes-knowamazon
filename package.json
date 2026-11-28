@@ -1,0 +1,11 @@
+{
+  "name": "n8n-nodes-knowamazon",
+  "version": "0.1.0",
+  "description": "KnowAmazon Amazon research and evidence workflows for self-hosted n8n",
+  "keywords": ["n8n-community-node-package", "n8n", "amazon", "asin", "knowamazon"],
+  "homepage": "https://knowamazon.com",
+  "repository": {"type": "git", "url": "https://github.com/ivyhan809-ux/n8n-nodes-knowamazon.git"},
+  "engines": {"node": ">=22"},
+  "files": ["KnowAmazon.node.js", "KnowAmazonApi.credentials.js", "demo-workflow.json", "README.md"],
+  "n8n": {"n8nNodesApiVersion": 1, "credentials": ["KnowAmazonApi.credentials.js"], "nodes": ["KnowAmazon.node.js"]}
+}

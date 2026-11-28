@@ -1,0 +1,11 @@
+{
+  "name": "KnowAmazon ASIN evidence demo",
+  "id": "KnowAmazonDemo01",
+  "nodes": [
+    {"parameters": {}, "id": "da6aec94-d252-4e97-8204-b8789ad6bb69", "name": "Manual Trigger", "type": "n8n-nodes-base.manualTrigger", "typeVersion": 1, "position": [0, 0]},
+    {"parameters": {"action": "asin-evidence", "marketplace": "US", "asins": "DEMO000001,DEMO000002", "mode": "demo", "planOnly": false, "includeKeywords": false, "maxAttempts": 0}, "id": "a9a9d6c0-8760-4889-bff7-1ece9a0df337", "name": "ASIN Evidence", "type": "n8n-nodes-knowamazon.knowAmazon", "typeVersion": 1, "position": [260, 0]}
+  ],
+  "connections": {"Manual Trigger": {"main": [[{"node": "ASIN Evidence", "type": "main", "index": 0}]]}},
+  "settings": {"executionOrder": "v1"},
+  "active": false
+}
